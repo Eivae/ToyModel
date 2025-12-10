@@ -1,0 +1,26 @@
+#server:
+#  port: 8081
+
+
+
+
+# 数据库名
+#database:
+#  name: toymodel
+
+# mybatis 的相关配置
+mybatis-plus:
+  configuration:
+    # 开启下划线转驼峰
+    map-underscore-to-camel-case: true
+
+
+# --------以下为原来在 resouces-env 中的内容---------
+spring:
+  config:
+    import: application-image.yml
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/toymodel?useUnicode=true&allowPublicKeyRetrieval=true&autoReconnect=true&characterEncoding=UTF-8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: root

@@ -1,0 +1,8 @@
+image:
+  abs-tmp-path: D:/Java/Project/tmp/image/
+
+spring:
+  web:
+    resources:
+      static-locations:
+        - file:///d:${image.abs-tmp-path}
